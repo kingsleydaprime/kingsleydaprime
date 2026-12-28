@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="195" viewBox="0 0 410 195" role="img" aria-label="My past year on GitHub" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<rect width="410" height="195" rx="5" fill="#1c1917"/>
+<text x="24" y="36" font-size="17" font-weight="600" fill="#0891b2">My past year on GitHub</text>
+<text x="24" y="72" font-size="14" fill="#ffffff">Contributions</text>
+<text x="386" y="72" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">2,929</text>
+<text x="24" y="104" font-size="14" fill="#ffffff">Commits to public repos</text>
+<text x="386" y="104" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">2,064</text>
+<text x="24" y="136" font-size="14" fill="#ffffff">Public repos I committed to</text>
+<text x="386" y="136" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">24</text>
+<text x="24" y="168" font-size="14" fill="#ffffff">Public projects (all time)</text>
+<text x="386" y="168" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">50</text>
+</svg>

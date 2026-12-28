@@ -32,12 +32,17 @@ And when I should have been doing something else, **[Counter football](https://g
 - **When the job needs it:** Python, Java with Spring Boot, Go, AWS, Terraform
 - **For hardware and vision:** ESP32, Arduino, ROS, MediaPipe
 
-## My streak
+## My GitHub
 
 <a href="https://github.com/kingsleydaprime">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kingsleydaprime&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Kingsley's GitHub contribution streak" />
 </a>
 
+<img src="images/stats.svg" width="410" alt="Kingsley's GitHub stats for the past year" /> <img src="images/languages.svg" width="410" alt="Kingsley's top languages" />
+
 ## Find me
+
+<a href="https://github.com/kingsleydaprime"><img src="https://img.shields.io/github/followers/kingsleydaprime?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Followers on GitHub" /></a>
+<a href="https://x.com/kingsleydaprime"><img src="https://img.shields.io/twitter/follow/kingsleydaprime?logo=x&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Follow on X" /></a>
 
 [Portfolio](https://kingsleydaprime.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kingsleydaprime) · [X](https://x.com/kingsleydaprime) · [Blog](https://kingsleydaprime.hashnode.dev) · [kingsleydaprime@gmail.com](mailto:kingsleydaprime@gmail.com)
