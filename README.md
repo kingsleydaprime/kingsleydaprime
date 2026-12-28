@@ -24,6 +24,12 @@ And when I should have been doing something else, [Biro soccer](https://biro-soc
 - **When the job needs it:** Python, Java with Spring Boot, Go, AWS, Terraform
 - **For hardware and vision:** ESP32, Arduino, ROS, MediaPipe
 
+## My streak
+
+<a href="https://github.com/kingsleydaprime">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kingsleydaprime&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Kingsley's GitHub contribution streak" />
+</a>
+
 ## Find me
 
 [Portfolio](https://kingsleydaprime.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kingsleydaprime) · [X](https://x.com/kingsleydaprime) · [Blog](https://kingsleydaprime.hashnode.dev) · [kingsleydaprime@gmail.com](mailto:kingsleydaprime@gmail.com)
