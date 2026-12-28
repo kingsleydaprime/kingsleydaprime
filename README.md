@@ -43,6 +43,6 @@ And when I should have been doing something else, **[Counter football](https://g
 ## Find me
 
 <a href="https://github.com/kingsleydaprime"><img src="https://img.shields.io/github/followers/kingsleydaprime?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Followers on GitHub" /></a>
-<a href="https://x.com/kingsleydaprime"><img src="https://img.shields.io/twitter/follow/kingsleydaprime?logo=x&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Follow on X" /></a>
+<a href="https://x.com/kingsleydaprime"><img src="https://img.shields.io/badge/Follow-%40kingsleydaprime-0891b2?style=for-the-badge&logo=x&labelColor=1c1917" alt="Follow on X" /></a>
 
 [Portfolio](https://kingsleydaprime.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kingsleydaprime) · [X](https://x.com/kingsleydaprime) · [Blog](https://kingsleydaprime.hashnode.dev) · [kingsleydaprime@gmail.com](mailto:kingsleydaprime@gmail.com)
