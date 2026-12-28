@@ -9,6 +9,8 @@ USER = "kingsleydaprime"
 OUT = Path(__file__).resolve().parent.parent / "images"
 BG, TEXT, MUTED, ACCENT, TRACK = "#1c1917", "#ffffff", "#a8a29e", "#0891b2", "#292524"
 W, H = 410, 195
+# Mostly scripts that draw lesson diagrams, so it would drown out the real projects.
+SKIP_LANGUAGES_FROM = {"knowledgebase"}
 
 QUERY = """
 query($u: String!, $after: String) {
@@ -21,7 +23,7 @@ query($u: String!, $after: String) {
     repositories(first: 100, after: $after, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
       pageInfo { hasNextPage endCursor }
-      nodes { languages(first: 20, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name color } } } }
+      nodes { name languages(first: 20, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name color } } } }
     }
   }
 }"""
@@ -84,7 +86,7 @@ def languages_card(sizes, colors):
         out.append(f'<circle cx="{cx + 5}" cy="{y - 5}" r="5" fill="{colors[name]}"/>')
         out.append(f'<text x="{cx + 18}" y="{y}" font-size="13" fill="{TEXT}">{escape(name)} '
                    f'<tspan fill="{MUTED}">{100 * size / total:.1f}%</tspan></text>')
-    return card("Top languages", "\n".join(out))
+    return card("Top languages in my projects", "\n".join(out))
 
 
 def main():
@@ -93,6 +95,8 @@ def main():
     while True:
         repos = page["repositories"]
         for repo in repos["nodes"]:
+            if repo["name"] in SKIP_LANGUAGES_FROM:
+                continue
             for edge in repo["languages"]["edges"]:
                 name = edge["node"]["name"]
                 sizes[name] = sizes.get(name, 0) + edge["size"]
