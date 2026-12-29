@@ -3,13 +3,13 @@
 <text x="24" y="36" font-size="17" font-weight="600" fill="#0891b2">Top languages in my projects</text>
 <clipPath id="bar"><rect x="24" y="54" width="362" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)"><rect x="24" y="54" width="362" height="9" fill="#292524"/>
-<rect x="24.00" y="54" width="248.65" height="9" fill="#3178c6"/>
-<rect x="272.65" y="54" width="39.89" height="9" fill="#336790"/>
-<rect x="312.54" y="54" width="20.14" height="9" fill="#e34c26"/>
-<rect x="332.68" y="54" width="14.83" height="9" fill="#b07219"/>
-<rect x="347.51" y="54" width="14.66" height="9" fill="#f1e05a"/>
-<rect x="362.17" y="54" width="13.25" height="9" fill="#663399"/>
-<rect x="375.42" y="54" width="8.39" height="9" fill="#3572A5"/>
+<rect x="24.00" y="54" width="248.64" height="9" fill="#3178c6"/>
+<rect x="272.64" y="54" width="39.89" height="9" fill="#336790"/>
+<rect x="312.53" y="54" width="20.14" height="9" fill="#e34c26"/>
+<rect x="332.67" y="54" width="14.83" height="9" fill="#b07219"/>
+<rect x="347.50" y="54" width="14.66" height="9" fill="#f1e05a"/>
+<rect x="362.16" y="54" width="13.25" height="9" fill="#663399"/>
+<rect x="375.41" y="54" width="8.40" height="9" fill="#3572A5"/>
 <rect x="383.81" y="54" width="0.83" height="9" fill="#41b883"/>
 </g>
 <circle cx="29" cy="87" r="5" fill="#3178c6"/>
